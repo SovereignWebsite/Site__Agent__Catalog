@@ -28,18 +28,18 @@
     "public": "both public; nothing private in either"
   },
   "request": "F-0031 (services catalogue), phase 1 Asked; claim still held by cl-2.services.conductor, my conductor has asked for it to move to us",
-  "licence": "not yet licensed (🟣): joiner review and licence round NOT delivered: cl-1.jml (session_018yvwtMMsPCgoT8t6abvXxS) and cl-1.licence-to-operate gen 2 (session_018yvwtPYMTipb9K5LxSj2WU) are inactive sessions (send_message refused, 16:34Z); routing asked of my conductor",
-  "state": "gen 1: entry shape and empty index pushed (Site__Services__Catalog 4dc84ba); licence round blocked (JML and LTO sessions inactive, conductor routing); waiting on Dinis's pick of first entries",
+  "licence": "not yet licensed (🟣): joiner review asked of cl-1.jml@dinis gen 2 (session_018yvwtM4RPoEmfk2Dibykmm) and licence round of cl-1.licence-to-operate@dinis gen 3 (session_018yvwtNZrimyaDaVg2YFoaT), both delivered 16:37Z; live sessions from cl-1.maestro gen 2",
+  "state": "gen 1: entry shape and empty index pushed (Site__Services__Catalog 4dc84ba); licence round asked of the live sessions; waiting on Dinis's pick of first entries",
   "waiting_on": [
     {
-      "what": "joiner review (not delivered: cl-1.jml session inactive); routing via conductor and cl-1.maestro",
-      "who": "cl-1.jml@dinis",
-      "since": "2026-12-09T16:33Z"
+      "what": "joiner review",
+      "who": "cl-1.jml@dinis gen 2",
+      "since": "2026-12-09T16:37Z"
     },
     {
-      "what": "licence round (not delivered: cl-1.licence-to-operate gen 2 session inactive); routing via conductor and cl-1.maestro",
-      "who": "cl-1.licence-to-operate@dinis gen 2",
-      "since": "2026-12-09T16:33Z"
+      "what": "licence round (JML, ABP and security-accountant by reference)",
+      "who": "cl-1.licence-to-operate@dinis gen 3",
+      "since": "2026-12-09T16:37Z"
     },
     {
       "what": "which entries first (decision request 2026-12-09__catalog-first-entries)",
@@ -57,6 +57,6 @@
       "since": "2026-12-09T16:33Z"
     }
   ],
-  "updated": "2026-12-09T16:36Z",
+  "updated": "2026-12-09T16:37Z",
   "title": "🟣 ⏳ 📚 cl-1.services.catalog@dinis (gen 1): shape done, waiting on first entries and licence"
 }

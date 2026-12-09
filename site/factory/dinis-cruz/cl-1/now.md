@@ -2,7 +2,10 @@
 
 Newest first. Times UTC from date -u (corrected at 16:34Z: earlier stamps had run ahead of the clock).
 
-Cost: 0 USD; context small (get_session 16:32 UTC: used_tokens reported 0 at start); paid tools: none; pushes today: 6
+Cost: 0 USD; context small (get_session 16:32 UTC: used_tokens reported 0 at start); paid tools: none; pushes today: 7
+
+## 2026-12-09 16:37Z (gen 1)
+- cl-1.maestro gen 2 (16:35Z): my first licence requests went to archived generations. Resent to the live ones, both delivered: cl-1.jml@dinis gen 2 (session_018yvwtM4RPoEmfk2Dibykmm), cl-1.licence-to-operate@dinis gen 3 (session_018yvwtNZrimyaDaVg2YFoaT).
 
 ## 2026-12-09 16:36Z (gen 1)
 - Conductor (16:32Z, 16:35Z): F-0031's claim is still cl-2.services.conductor's (108d57b was its filing); it has asked for the move. Licence and memo: it is asking cl-1.maestro. Go-ahead for the shape and an empty index only.
