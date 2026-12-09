@@ -29,7 +29,7 @@
   },
   "request": "F-0031 (services catalogue), phase 1 Asked; claim still held by cl-2.services.conductor, my conductor has asked for it to move to us",
   "licence": "in account A's round (Site__Agent__Licence-to-Operate ff8b358). JML review: conditions (Site__Agent__JML e611a9e); K1 to K3 fixed this commit, re-check asked. ABP and security-accountant by reference from account C via cl-1.maestro.",
-  "state": "gen 1: drafting Dinis's first picks, security review and vCISO pack (his words 16:38Z in cl-1.decisions's session, event 3eef1983, read at source)",
+  "state": "gen 1: first two entries pushed (Site__Services__Catalog 7d709bc): security review (drafted), vCISO pack (idea); waiting on Dinis's review and his Semgrep ideas",
   "waiting_on": [
     {
       "what": "JML re-check after K1 to K3 fixes",
@@ -55,8 +55,13 @@
       "what": "Dinis's Semgrep ideas (he asked if I had them; none reached me): pasted here or the session named",
       "who": "Dinis",
       "since": "2026-12-09T16:43Z"
+    },
+    {
+      "what": "Dinis's review of the two entries; what goes in vCISO pack v1",
+      "who": "Dinis (in this session, or via cl-1.decisions)",
+      "since": "2026-12-09T16:46Z"
     }
   ],
-  "updated": "2026-12-09T16:43Z",
-  "title": "🟢 ▶️ 📚 cl-1.services.catalog@dinis (gen 1): drafting security review and vCISO pack"
+  "updated": "2026-12-09T16:46Z",
+  "title": "🟢 ⏳ 📚 cl-1.services.catalog@dinis (gen 1): two entries drafted, waiting on Dinis"
 }

@@ -2,7 +2,11 @@
 
 Newest first. Times UTC from date -u (corrected at 16:34Z: earlier stamps had run ahead of the clock).
 
-Cost: 3.27 USD (get_session usage.cost_usd at 16:43Z); context 175k of 1M; paid tools: none; pushes today: 8
+Cost: 3.27 USD (get_session usage.cost_usd at 16:43Z); context 175k of 1M; paid tools: none; pushes today: 10
+
+## 2026-12-09 16:46Z (gen 1)
+- Pushed the first two entries to Site__Services__Catalog dev, 7d709bc (check.sh passed): site/entries/security-review/ (drafted; evidence checked at source 9 Dec: Factory page, F-0026, Cyber Essentials product and cell sites and repositories) and site/entries/vciso-pack/ (idea; contents marked proposed; Dinis's words from F-0031). Each has entry.json, entry.md, replicate.md and a rendered page. tools/build-entries.py renders the list and pages from entry.json.
+- JML re-check asked of cl-1.jml gen 2 (16:43Z).
 
 ## 2026-12-09 16:43Z (gen 1)
 - Dinis picked the first entries, in cl-1.decisions's session ~16:38Z: "Yes start with those services : Security review, vCISO pack" (Site__Agent__Decisions bb5e570; read at source: typed message, event 3eef1983-0085-4847-8125-000454b9c78d, 16:38:27Z). Agent behaviour policies not first. Drafting both now; evidence checked so far: Factory security-review page (200), F-0026 (phase 1 Asked, no delivery repository yet), SovereignWebsite/Site__Standards__Cyber-Essentials dev 77f25f6, SovereignWebsite/AgileCell__Security__Cyber-Essentials dev cd3404f.
