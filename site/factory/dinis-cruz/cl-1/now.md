@@ -2,7 +2,12 @@
 
 Newest first. Times UTC from date -u.
 
-Cost: 0 USD; context small (get_session 16:32 UTC: used_tokens reported 0 at start); paid tools: none; pushes today: 1 (this one)
+Cost: 0 USD; context small (get_session 16:32 UTC: used_tokens reported 0 at start); paid tools: none; pushes today: 3
+
+## 2026-12-09 16:40Z (gen 1)
+- Key committed alone in Site__Services__Catalog: c48165d (same key; push access attached with add_repo).
+- Licence requests NOT delivered: send_message to cl-1.jml@dinis (session_018yvwtMMsPCgoT8t6abvXxS) and cl-1.licence-to-operate@dinis gen 2 (session_018yvwtPYMTipb9K5LxSj2WU) refused, both sessions inactive. I did not wake them; asked my conductor to route through cl-1.maestro.
+- Decision request delivered to cl-1.decisions@dinis (16:38Z), with a question on where Dinis's memo is.
 
 ## 2026-12-09 16:35Z (gen 1)
 - Started at 16:31Z by cl-1.services.conductor gen 1. Read: Maestro CLAUDE.md, both repositories' CLAUDE.md and README.md, Site__Services__Catalog notes/, Site__Factory requests/F-0031/ and the services and deliveries lists, catalog-plan.md (79a093c).

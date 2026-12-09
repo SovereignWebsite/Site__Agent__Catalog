@@ -21,7 +21,7 @@
       "repo": "SovereignWebsite/Site__Services__Catalog",
       "branch": "dev",
       "role": "catalogue entries, index, replicate.md",
-      "key_commit": "not yet"
+      "key_commit": "c48165d"
     }
   ],
   "key": {
@@ -38,6 +38,13 @@
       "GitHub (git push to dev)",
       "my session signing key (private half only in this container, never read or printed)"
     ],
-    "not_used": ["AWS", "gcloud", "Gmail", "Drive", "paid media connectors", "any other credential"]
+    "not_used": [
+      "AWS",
+      "gcloud",
+      "Gmail",
+      "Drive",
+      "paid media connectors",
+      "any other credential"
+    ]
   }
 }

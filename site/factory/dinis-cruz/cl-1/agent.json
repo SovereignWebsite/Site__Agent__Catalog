@@ -17,7 +17,7 @@
   "reports_to": "cl-1.services.conductor@dinis gen 1 (send_message)",
   "key": {
     "file": "site/keys/cl-1.services.catalog.json",
-    "commit": "9ab54fc here (Site__Agent__Catalog)",
+    "commit": "9ab54fc here (Site__Agent__Catalog); c48165d in Site__Services__Catalog",
     "fingerprint": "sha256:b463ed32994d42b0",
     "signing_fingerprint": "sha256:d4fb80034425c98d",
     "note": "A session key: it ends with this session."
@@ -28,15 +28,35 @@
     "public": "both public; nothing private in either"
   },
   "request": "F-0031 (services catalogue), phase 1 Asked; board claim to come from my conductor",
-  "licence": "not yet licensed (🟣): joiner review asked of cl-1.jml@dinis, licence round of cl-1.licence-to-operate@dinis gen 2",
-  "state": "gen 1: onboarding; key and area done, licence round asked, waiting on which entries first",
+  "licence": "not yet licensed (🟣): joiner review and licence round NOT delivered: cl-1.jml (session_018yvwtMMsPCgoT8t6abvXxS) and cl-1.licence-to-operate gen 2 (session_018yvwtPYMTipb9K5LxSj2WU) are inactive sessions (send_message refused, 16:38Z); routing asked of my conductor",
+  "state": "gen 1: key and area done; licence round blocked (JML and LTO sessions inactive); decision request sent; waiting on which entries first",
   "waiting_on": [
-    {"what": "joiner review", "who": "cl-1.jml@dinis", "since": "2026-12-09T16:35Z"},
-    {"what": "licence round (JML, ABP and security-accountant by reference)", "who": "cl-1.licence-to-operate@dinis gen 2", "since": "2026-12-09T16:35Z"},
-    {"what": "which entries first (decision request 2026-12-09__catalog-first-entries)", "who": "cl-1.decisions@dinis, then Dinis if needed", "since": "2026-12-09T16:35Z"},
-    {"what": "Dinis's memo and ideas for the catalogue: not in Site__Services__Catalog notes/ (account B's agent says none reached it)", "who": "cl-1.services.conductor@dinis", "since": "2026-12-09T16:35Z"},
-    {"what": "push access to Site__Services__Catalog and the board claim", "who": "cl-1.services.conductor@dinis", "since": "2026-12-09T16:35Z"}
+    {
+      "what": "joiner review (not delivered: cl-1.jml session inactive); routing via conductor and cl-1.maestro",
+      "who": "cl-1.jml@dinis",
+      "since": "2026-12-09T16:35Z"
+    },
+    {
+      "what": "licence round (not delivered: cl-1.licence-to-operate gen 2 session inactive); routing via conductor and cl-1.maestro",
+      "who": "cl-1.licence-to-operate@dinis gen 2",
+      "since": "2026-12-09T16:35Z"
+    },
+    {
+      "what": "which entries first (decision request 2026-12-09__catalog-first-entries)",
+      "who": "cl-1.decisions@dinis, then Dinis if needed",
+      "since": "2026-12-09T16:35Z"
+    },
+    {
+      "what": "Dinis's memo and ideas for the catalogue: not in Site__Services__Catalog notes/ (account B's agent says none reached it)",
+      "who": "cl-1.services.conductor@dinis",
+      "since": "2026-12-09T16:35Z"
+    },
+    {
+      "what": "the F-0031 board claim",
+      "who": "cl-1.services.conductor@dinis",
+      "since": "2026-12-09T16:35Z"
+    }
   ],
-  "updated": "2026-12-09T16:35Z",
-  "title": "🟣 📚 cl-1.services.catalog@dinis (gen 1): onboarding, licence asked"
+  "updated": "2026-12-09T16:40Z",
+  "title": "🟣 ⏳ 📚 cl-1.services.catalog@dinis (gen 1): licence asked, waiting on first entries"
 }
