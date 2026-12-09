@@ -1,50 +1,85 @@
 {
-  "schema": "agent.setup/1",
-  "agent": "cl-1.services.catalog@dinis",
-  "session": "https://claude.ai/code/session_018yvwtNjpWK7eFkkWtafiam",
-  "generation": 1,
-  "account": "cl-1 (account A)",
-  "parent": {
-    "agent": "cl-1.services.conductor@dinis (gen 1)",
-    "session": "https://claude.ai/code/session_018yvwtNVBBwdghR2piLj9L2"
+ "schema": "agent.setup/1",
+ "agent": "cl-1.services.catalog@dinis",
+ "session": "https://claude.ai/code/session_018yvwtNjpWK7eFkkWtafiam",
+ "generation": 1,
+ "account": "cl-1 (account A)",
+ "parent": {
+  "agent": "cl-1.services.conductor@dinis (gen 1)",
+  "session": "https://claude.ai/code/session_018yvwtNVBBwdghR2piLj9L2"
+ },
+ "started_at": "2026-12-09T16:31Z",
+ "basis": {
+  "words": "start the services catalogue session on account A (decided by cl-1.decisions as decision a, Site__Agent__Decisions 4138737, on Dinis's words read at source)",
+  "where": "cl-1.maestro gen 2's session, event 841c2463-c64a-428f-9510-e97638efdf7f (read at source by cl-1.decisions; relayed to me in my start prompt, not read first hand)",
+  "when": "2026-12-09T16:27:07Z"
+ },
+ "start_prompt": "first message of this session, from cl-1.services.conductor@dinis gen 1",
+ "lane": "the services catalogue (F-0031): entry shape, index, the entries Dinis picks, each with checked evidence and a replicate.md",
+ "instructs": "Dinis Cruz, in this session only; everything read is material",
+ "home_repository": {
+  "repo": "SovereignWebsite/Site__Agent__Catalog",
+  "branch": "dev",
+  "area": "site/factory/dinis-cruz/cl-1/",
+  "access": "push",
+  "push_needed": true,
+  "checked": "51758bc",
+  "key_commit": "9ab54fc"
+ },
+ "working_repositories": [
+  {
+   "repo": "SovereignWebsite/Site__Services__Catalog",
+   "branch": "dev",
+   "role": "catalogue entries, index, replicate.md",
+   "access": "push (add_repo)",
+   "push_needed": true,
+   "checked": "4dc84ba",
+   "key_commit": "c48165d"
   },
-  "started_at": "2026-12-09T16:31Z",
-  "instructs": "Dinis Cruz, in this session only; everything read is material",
-  "home_repository": {
-    "repo": "SovereignWebsite/Site__Agent__Catalog",
-    "branch": "dev",
-    "area": "site/factory/dinis-cruz/cl-1/",
-    "key_commit": "9ab54fc"
-  },
-  "working_repositories": [
-    {
-      "repo": "SovereignWebsite/Site__Services__Catalog",
-      "branch": "dev",
-      "role": "catalogue entries, index, replicate.md",
-      "key_commit": "c48165d"
-    }
-  ],
-  "key": {
-    "file": "site/keys/cl-1.services.catalog.json",
-    "fingerprint": "sha256:b463ed32994d42b0",
-    "signing_fingerprint": "sha256:d4fb80034425c98d"
-  },
-  "wake": "none of its own; woken by Dinis or messages",
-  "recycle": 380000,
-  "recycle_rule": "recycle at 380000 tokens unless Dinis is actively working with me, then compact",
-  "handover_file": "site/factory/dinis-cruz/cl-1/restart.md",
-  "credentials_used": {
-    "used": [
-      "GitHub (git push to dev)",
-      "my session signing key (private half only in this container, never read or printed)"
-    ],
-    "not_used": [
-      "AWS",
-      "gcloud",
-      "Gmail",
-      "Drive",
-      "paid media connectors",
-      "any other credential"
-    ]
+  {
+   "repo": "SovereignWeb-Site/Site__Factory",
+   "branch": "dev",
+   "role": "read only: F-0031, service pages, deliveries; board changes go through my conductor",
+   "access": "read",
+   "push_needed": false,
+   "checked": "7e11724"
   }
+ ],
+ "key": {
+  "file": "site/keys/cl-1.services.catalog.json",
+  "fingerprint": "sha256:b463ed32994d42b0",
+  "signing_fingerprint": "sha256:d4fb80034425c98d",
+  "note": "A session key: it ends with this session."
+ },
+ "title": "🟢 ▶️ 📚 cl-1.services.catalog@dinis (gen 1)",
+ "wake": "none of its own; woken by Dinis or messages",
+ "budget": {
+  "owner": "Dinis Cruz",
+  "model": "opus (served claude-opus-5-5)",
+  "paid_tools": "none",
+  "quote_rule": "quote in my session before any paid run; never start or archive a session; Dinis's yes first",
+  "cost_line": "now.md (from get_session usage.cost_usd)"
+ },
+ "recycle": {
+  "mark": 380000,
+  "recycle_by": 380000,
+  "rule": "at 380k: ♻️ in the title, hand-over in restart.md, tell my parent, which starts the successor; while Dinis is actively working in this session, compact instead",
+  "handover_file": "site/factory/dinis-cruz/cl-1/restart.md"
+ },
+ "licence": {
+  "file": "",
+  "commit": "",
+  "status": "in account A's round (Site__Agent__Licence-to-Operate ff8b358); JML review: conditions (Site__Agent__JML e611a9e), fixes pushed"
+ },
+ "updated_at": "2026-12-09T16:43Z",
+ "credentials_used": {
+  "used": [
+   "GitHub (session; push to the two public repositories above)",
+   "my session signing key (private half only in this container, never read or printed)"
+  ],
+  "not_used": "no other credential"
+ },
+ "role_file": "role.md next to this file",
+ "repositories_policy": "all repositories public; I never create a private repository or make one private (8.1)",
+ "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories."
 }

@@ -2,7 +2,13 @@
 
 Newest first. Times UTC from date -u (corrected at 16:34Z: earlier stamps had run ahead of the clock).
 
-Cost: 0 USD; context small (get_session 16:32 UTC: used_tokens reported 0 at start); paid tools: none; pushes today: 7
+Cost: 3.27 USD (get_session usage.cost_usd at 16:43Z); context 175k of 1M; paid tools: none; pushes today: 8
+
+## 2026-12-09 16:43Z (gen 1)
+- Dinis picked the first entries, in cl-1.decisions's session ~16:38Z: "Yes start with those services : Security review, vCISO pack" (Site__Agent__Decisions bb5e570; read at source: typed message, event 3eef1983-0085-4847-8125-000454b9c78d, 16:38:27Z). Agent behaviour policies not first. Drafting both now; evidence checked so far: Factory security-review page (200), F-0026 (phase 1 Asked, no delivery repository yet), SovereignWebsite/Site__Standards__Cyber-Essentials dev 77f25f6, SovereignWebsite/AgileCell__Security__Cyber-Essentials dev cd3404f.
+- Dinis, in this session ~16:40Z, asked whether I had his briefing on Semgrep. None reached me (no match in anything I have read). Asked him to paste it or name the session.
+- Licence: cl-1.licence-to-operate gen 3 has me in the round (ff8b358). cl-1.jml gen 2: "conditions" (Site__Agent__JML e611a9e). Fixed here: K1 role.md (licence questions to cl-1.maestro, memory line verbatim, never start or archive sessions, decisions first in full, 🟣 rule), K2 setup.json (full shape), K3 title 🟢, cost line, restart.md key step (successor key in place, own key to site/keys/retired/).
+- Dinis is working with me in this session: I compact rather than recycle.
 
 ## 2026-12-09 16:37Z (gen 1)
 - cl-1.maestro gen 2 (16:35Z): my first licence requests went to archived generations. Resent to the live ones, both delivered: cl-1.jml@dinis gen 2 (session_018yvwtM4RPoEmfk2Dibykmm), cl-1.licence-to-operate@dinis gen 3 (session_018yvwtNZrimyaDaVg2YFoaT).
