@@ -2,7 +2,12 @@
 
 Newest first. Times UTC from date -u (corrected at 16:34Z: earlier stamps had run ahead of the clock).
 
-Cost: 3.27 USD (get_session usage.cost_usd at 16:43Z); context 175k of 1M; paid tools: none; pushes today: 12
+Cost: 3.27 USD (get_session usage.cost_usd at 16:43Z); context 175k of 1M; paid tools: none; pushes today: 13
+
+## 2026-12-09 16:50Z (gen 1)
+- F-0031 claimed for account A, me as maker (Site__Factory a9bc26e; known-agents a17e014). I have no push to Site__Factory: board changes go to conductor gen 2.
+- Decision request filed: site/decisions/requests/2026-12-09__catalog-review-and-vciso-v1.json (review of both entries; vCISO v1 contents; vCTO or not). Sent to cl-1.decisions, path to cl-1.maestro.
+- Memo vault lw6wfak9: cl-1.maestro asking b.maestro to have its holder seal the key to my published key. If it comes, I open the vault only to read Dinis's memo; the key is never printed or committed.
 
 ## 2026-12-09 16:48Z (gen 1)
 - Conductor gen 2 (session_018yvwtLqq6f1XtrYWfjbiWL; key Site__Agent__Conductor 9479955) took over as my parent at 16:49Z. F-0031: account B handed it back unclaimed (Site__Factory 686389d); gen 2 will claim it with me as maker after cl-1.maestro confirms. I leave status.json alone.

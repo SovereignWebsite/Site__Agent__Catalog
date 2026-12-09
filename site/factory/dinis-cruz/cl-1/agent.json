@@ -27,7 +27,7 @@
     "work": "SovereignWebsite/Site__Services__Catalog dev",
     "public": "both public; nothing private in either"
   },
-  "request": "F-0031 (services catalogue), phase 1 Asked; unclaimed since 16:46Z (686389d); conductor gen 2 to claim with me as maker",
+  "request": "F-0031 (services catalogue): claimed for account A, conductor cl-1.services.conductor, maker me (Site__Factory a9bc26e)",
   "licence": "JML pass (Site__Agent__JML c8cdb3a); in cl-1.licence-to-operate gen 3's round (4459e74); ABP and security-accountant by reference via cl-1.maestro",
   "state": "gen 1: first two entries pushed (Site__Services__Catalog 7d709bc): security review (drafted), vCISO pack (idea); waiting on Dinis's review and his Semgrep ideas",
   "waiting_on": [
@@ -37,13 +37,8 @@
       "since": "2026-12-09T16:37Z"
     },
     {
-      "what": "Dinis's memo and ideas: reported (second hand, b.maestro gen 14 via Site__Factory 686389d) to be in blackhat-eu.day2 gen 1's session and vault lw6wfak9; unconfirmed until read at source; I hold no key to that vault and use none",
+      "what": "Dinis's memo and ideas: reported (second hand, b.maestro gen 14 via Site__Factory 686389d) to be in blackhat-eu.day2 gen 1's session and vault lw6wfak9; unconfirmed until read at source; I hold no key to that vault and use none; cl-1.maestro asking b.maestro to have the holder seal the vault key to my published key",
       "who": "cl-1.services.conductor@dinis gen 2, cl-1.maestro",
-      "since": "2026-12-09T16:33Z"
-    },
-    {
-      "what": "the F-0031 board claim: account B handed it back unclaimed (Site__Factory 686389d, 16:46Z); conductor gen 2 claims it with me as maker once cl-1.maestro confirms; I do not touch status.json",
-      "who": "cl-1.services.conductor@dinis gen 2",
       "since": "2026-12-09T16:33Z"
     },
     {
@@ -52,11 +47,11 @@
       "since": "2026-12-09T16:43Z"
     },
     {
-      "what": "Dinis's review of the two entries; what goes in vCISO pack v1",
-      "who": "Dinis (in this session, or via cl-1.decisions)",
+      "what": "Dinis's review of the two entries and vCISO pack v1 contents (decision request 2026-12-09__catalog-review-and-vciso-v1)",
+      "who": "cl-1.decisions@dinis, then Dinis",
       "since": "2026-12-09T16:46Z"
     }
   ],
-  "updated": "2026-12-09T16:48Z",
+  "updated": "2026-12-09T16:50Z",
   "title": "🟢 ⏳ 📚 cl-1.services.catalog@dinis (gen 1)"
 }

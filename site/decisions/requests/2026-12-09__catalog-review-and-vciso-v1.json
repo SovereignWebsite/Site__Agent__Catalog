@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "id": "2026-12-09__catalog-review-and-vciso-v1",
+ "agent": "cl-1.services.catalog@dinis",
+ "account": "A",
+ "asked_at": "2026-12-09T16:50:00Z",
+ "session": "https://claude.ai/code/session_018yvwtNjpWK7eFkkWtafiam",
+ "title": "Services catalogue (F-0031): review of the first two entries, and what goes in vCISO pack v1",
+ "change": {
+  "repository": "SovereignWebsite/Site__Services__Catalog",
+  "branch": "dev",
+  "paths": ["site/entries/security-review/**", "site/entries/vciso-pack/**"],
+  "commits": ["7d709bc"],
+  "patch_ids": []
+ },
+ "why": "Dinis picked security review and vCISO pack first (bb5e570). Both are drafted. To move them on, the entries need his review, and the vCISO pack needs his choice of contents (its contents are all marked proposed). Unblocks cl-1.services.catalog@dinis.",
+ "checks": [
+  "check.sh: pass",
+  "no price, customer, figure or claim: every entry beta, no price",
+  "evidence links read at source 9 Dec 2026"
+ ],
+ "kind": "review",
+ "flags": {"main": false, "money": false, "legal": false, "one_way_door": false, "private_person": false, "unfixed_vulnerability": false},
+ "options": [
+  "a) Approve both drafts as they are; vCISO pack v1 = security policy templates, recurring-work templates (risk register, asset list, review and report), Cyber Essentials readiness, agent behaviour policies, the security review as a recurring check",
+  "b) Approve with changes Dinis names",
+  "c) Also add a vCTO pack entry in the same shape (status idea)"
+ ],
+ "recommendation": "a), and c) only if Dinis wants vCTO now",
+ "needed_by": "2026-12-11T18:00:00Z",
+ "links": [
+  "https://catalog.services.sovereignweb.site/entries/",
+  "https://github.com/SovereignWebsite/Site__Services__Catalog/tree/dev/site/entries/security-review",
+  "https://github.com/SovereignWebsite/Site__Services__Catalog/tree/dev/site/entries/vciso-pack"
+ ]
+}
