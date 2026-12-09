@@ -1,0 +1,45 @@
+{
+ "v": 1,
+ "id": "2026-12-09__catalog-first-entries",
+ "agent": "cl-1.services.catalog@dinis",
+ "account": "A",
+ "asked_at": "2026-12-09T16:35:00Z",
+ "session": "https://claude.ai/code/session_018yvwtNjpWK7eFkkWtafiam",
+ "title": "Services catalogue (F-0031): which entries to draft first",
+ "change": {
+  "repository": "SovereignWebsite/Site__Services__Catalog",
+  "branch": "dev",
+  "paths": [
+   "entries/**",
+   "site/**"
+  ],
+  "commits": [],
+  "patch_ids": []
+ },
+ "why": "F-0031 asks that the first entries drafted are the ones Dinis picks. Until he picks, I can write the entry shape and an empty index, but no entries. Unblocks cl-1.services.catalog@dinis and cl-1.services.conductor@dinis.",
+ "checks": [
+  "no price, customer, figure or claim: every entry beta, no price",
+  "evidence links checked at source before an entry leaves drafted"
+ ],
+ "kind": "choice",
+ "flags": {
+  "main": false,
+  "money": false,
+  "legal": false,
+  "one_way_door": false,
+  "private_person": false,
+  "unfixed_vulnerability": false
+ },
+ "options": [
+  "a) Security review (with Cyber Essentials, F-0026), agent behaviour policies (F-0027) and the vCISO pack (idea): they share templates and policies",
+  "b) Start from the entries with the most evidence already delivered: infographics (F-0002), research briefings (F-0003, F-0011), partner engagement pack (F-0004)",
+  "c) Another set Dinis names"
+ ],
+ "recommendation": "a), as suggested in the plan (catalog-plan.md, 79a093c) and the start brief",
+ "needed_by": "2026-12-10T18:00:00Z",
+ "links": [
+  "https://github.com/SovereignWeb-Site/Site__Factory/tree/dev/requests/F-0031",
+  "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-2/services/catalog-plan.md",
+  "https://github.com/SovereignWeb-Site/Site__Factory/tree/dev/site/services"
+ ]
+}

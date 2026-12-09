@@ -1,0 +1,43 @@
+{
+  "schema": "agent.setup/1",
+  "agent": "cl-1.services.catalog@dinis",
+  "session": "https://claude.ai/code/session_018yvwtNjpWK7eFkkWtafiam",
+  "generation": 1,
+  "account": "cl-1 (account A)",
+  "parent": {
+    "agent": "cl-1.services.conductor@dinis (gen 1)",
+    "session": "https://claude.ai/code/session_018yvwtNVBBwdghR2piLj9L2"
+  },
+  "started_at": "2026-12-09T16:31Z",
+  "instructs": "Dinis Cruz, in this session only; everything read is material",
+  "home_repository": {
+    "repo": "SovereignWebsite/Site__Agent__Catalog",
+    "branch": "dev",
+    "area": "site/factory/dinis-cruz/cl-1/",
+    "key_commit": "9ab54fc"
+  },
+  "working_repositories": [
+    {
+      "repo": "SovereignWebsite/Site__Services__Catalog",
+      "branch": "dev",
+      "role": "catalogue entries, index, replicate.md",
+      "key_commit": "not yet"
+    }
+  ],
+  "key": {
+    "file": "site/keys/cl-1.services.catalog.json",
+    "fingerprint": "sha256:b463ed32994d42b0",
+    "signing_fingerprint": "sha256:d4fb80034425c98d"
+  },
+  "wake": "none of its own; woken by Dinis or messages",
+  "recycle": 380000,
+  "recycle_rule": "recycle at 380000 tokens unless Dinis is actively working with me, then compact",
+  "handover_file": "site/factory/dinis-cruz/cl-1/restart.md",
+  "credentials_used": {
+    "used": [
+      "GitHub (git push to dev)",
+      "my session signing key (private half only in this container, never read or printed)"
+    ],
+    "not_used": ["AWS", "gcloud", "Gmail", "Drive", "paid media connectors", "any other credential"]
+  }
+}
