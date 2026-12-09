@@ -5,14 +5,15 @@
  "generation": 1,
  "account": "cl-1 (account A)",
  "parent": {
-  "agent": "cl-1.services.conductor@dinis (gen 1)",
-  "session": "https://claude.ai/code/session_018yvwtNVBBwdghR2piLj9L2"
+  "agent": "cl-1.services.conductor@dinis (gen 2)",
+  "session": "https://claude.ai/code/session_018yvwtLqq6f1XtrYWfjbiWL"
  },
  "started_at": "2026-12-09T16:31Z",
  "basis": {
-  "words": "start the services catalogue session on account A (decided by cl-1.decisions as decision a, Site__Agent__Decisions 4138737, on Dinis's words read at source)",
-  "where": "cl-1.maestro gen 2's session, event 841c2463-c64a-428f-9510-e97638efdf7f (read at source by cl-1.decisions; relayed to me in my start prompt, not read first hand)",
-  "when": "2026-12-09T16:27:07Z"
+  "words": "Dinis typed \"Yes start the designer\" in that event; the instruction to start the services catalogue session on account A is b.maestro's text he pasted alongside it, which cl-1.decisions took as his (decision a, Site__Agent__Decisions 4138737)",
+  "where": "cl-1.maestro gen 2's session, event 841c2463-c64a-428f-9510-e97638efdf7f (relayed to me in my start prompt; not read first hand)",
+  "when": "2026-12-09T16:27:07Z",
+  "first_entries": "Dinis typed \"Yes start with those services : Security review, vCISO pack\" in cl-1.decisions's session, event 3eef1983-0085-4847-8125-000454b9c78d, 2026-12-09T16:38:27Z (read at source by me)"
  },
  "start_prompt": "first message of this session, from cl-1.services.conductor@dinis gen 1",
  "lane": "the services catalogue (F-0031): entry shape, index, the entries Dinis picks, each with checked evidence and a replicate.md",
@@ -23,8 +24,9 @@
   "area": "site/factory/dinis-cruz/cl-1/",
   "access": "push",
   "push_needed": true,
-  "checked": "51758bc",
-  "key_commit": "9ab54fc"
+  "checked": "237c974",
+  "key_commit": "9ab54fc",
+  "clone_check": "https://github.com/SovereignWebsite/Site__Agent__Catalog, dev (16:47Z)"
  },
  "working_repositories": [
   {
@@ -33,8 +35,9 @@
    "role": "catalogue entries, index, replicate.md",
    "access": "push (add_repo)",
    "push_needed": true,
-   "checked": "4dc84ba",
-   "key_commit": "c48165d"
+   "checked": "7d709bc",
+   "key_commit": "c48165d",
+   "clone_check": "https://github.com/SovereignWebsite/site__services__catalog, dev (16:47Z)"
   },
   {
    "repo": "SovereignWeb-Site/Site__Factory",
@@ -51,7 +54,7 @@
   "signing_fingerprint": "sha256:d4fb80034425c98d",
   "note": "A session key: it ends with this session."
  },
- "title": "🟢 ▶️ 📚 cl-1.services.catalog@dinis (gen 1)",
+ "title": "🟢 ⏳ 📚 cl-1.services.catalog@dinis (gen 1)",
  "wake": "none of its own; woken by Dinis or messages",
  "budget": {
   "owner": "Dinis Cruz",
@@ -69,9 +72,10 @@
  "licence": {
   "file": "",
   "commit": "",
-  "status": "in account A's round (Site__Agent__Licence-to-Operate ff8b358); JML review: conditions (Site__Agent__JML e611a9e), fixes pushed"
+  "status": "JML pass (Site__Agent__JML c8cdb3a); round with cl-1.licence-to-operate gen 3 (licences/cl-1.services.catalog/gen1/, 4459e74); ABP and security-accountant by reference via cl-1.maestro",
+  "once_licensed": "publish licence JSON at licence/license.json in this area, send the link to cl-1.licence-to-operate, show the image from Site__Agent__Licence-to-Operate tools/lto-render.py in my session, record file and commit here"
  },
- "updated_at": "2026-12-09T16:43Z",
+ "updated_at": "2026-12-09T16:47Z",
  "credentials_used": {
   "used": [
    "GitHub (session; push to the two public repositories above)",
@@ -81,5 +85,9 @@
  },
  "role_file": "role.md next to this file",
  "repositories_policy": "all repositories public; I never create a private repository or make one private (8.1)",
- "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories."
+ "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
+ "parent_history": [
+  "cl-1.services.conductor@dinis gen 1 (session_018yvwtNVBBwdghR2piLj9L2), started me; recycled ~16:45Z"
+ ],
+ "rules": "dev only; signed; trailers; one push per turn; never start or archive a session; no paid run without a quote and Dinis's yes; never run sgit vault info unfiltered or any command whose output can carry a key or token (6.4a); no repository created, deleted, renamed or re-visibilitied (R14); a present tool or credential is not permission (R16); plain British English"
 }

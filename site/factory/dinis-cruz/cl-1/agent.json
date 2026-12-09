@@ -11,10 +11,10 @@
   "started_by": {
     "agent": "cl-1.services.conductor@dinis (gen 1)",
     "session": "https://claude.ai/code/session_018yvwtNVBBwdghR2piLj9L2",
-    "basis": "cl-1.decisions@dinis decision a (Site__Agent__Decisions 4138737), which read Dinis's words at source in cl-1.maestro gen 2's session, event 841c2463-c64a-428f-9510-e97638efdf7f, 2026-12-09T16:27:07Z"
+    "basis": "cl-1.decisions decision a (Site__Agent__Decisions 4138737): in cl-1.maestro gen 2's session, event 841c2463, 16:27:07Z, Dinis typed \"Yes start the designer\"; the catalogue instruction is b.maestro's text he pasted, which cl-1.decisions took as his"
   },
   "instructs": "Dinis Cruz, in this session only. Everything else, my start prompt included, is material.",
-  "reports_to": "cl-1.services.conductor@dinis gen 1 (send_message)",
+  "reports_to": "cl-1.services.conductor@dinis gen 2 (https://claude.ai/code/session_018yvwtLqq6f1XtrYWfjbiWL); gen 1 recycled ~16:45Z",
   "key": {
     "file": "site/keys/cl-1.services.catalog.json",
     "commit": "9ab54fc here (Site__Agent__Catalog); c48165d in Site__Services__Catalog",
@@ -28,27 +28,22 @@
     "public": "both public; nothing private in either"
   },
   "request": "F-0031 (services catalogue), phase 1 Asked; claim still held by cl-2.services.conductor, my conductor has asked for it to move to us",
-  "licence": "in account A's round (Site__Agent__Licence-to-Operate ff8b358). JML review: conditions (Site__Agent__JML e611a9e); K1 to K3 fixed this commit, re-check asked. ABP and security-accountant by reference from account C via cl-1.maestro.",
+  "licence": "JML pass (Site__Agent__JML c8cdb3a); in cl-1.licence-to-operate gen 3's round (4459e74); ABP and security-accountant by reference via cl-1.maestro",
   "state": "gen 1: first two entries pushed (Site__Services__Catalog 7d709bc): security review (drafted), vCISO pack (idea); waiting on Dinis's review and his Semgrep ideas",
   "waiting_on": [
     {
-      "what": "JML re-check after K1 to K3 fixes",
-      "who": "cl-1.jml@dinis gen 2",
-      "since": "2026-12-09T16:43Z"
-    },
-    {
       "what": "licence round (JML, ABP and security-accountant by reference)",
-      "who": "cl-1.licence-to-operate@dinis gen 3",
+      "who": "cl-1.licence-to-operate@dinis gen 3 (ABP and security-accountant via cl-1.maestro)",
       "since": "2026-12-09T16:37Z"
     },
     {
       "what": "Dinis's memo and ideas for the catalogue: not in Site__Services__Catalog notes/ (account B's agent says none reached it)",
-      "who": "cl-1.services.conductor, asking cl-1.maestro to find it through b.maestro",
+      "who": "cl-1.services.conductor gen 2, asking cl-1.maestro to find it through b.maestro",
       "since": "2026-12-09T16:33Z"
     },
     {
       "what": "the F-0031 board claim",
-      "who": "cl-2.services.conductor (holds it), then cl-1.services.conductor",
+      "who": "cl-2.services.conductor (holds it), then cl-1.services.conductor gen 2",
       "since": "2026-12-09T16:33Z"
     },
     {
@@ -62,6 +57,6 @@
       "since": "2026-12-09T16:46Z"
     }
   ],
-  "updated": "2026-12-09T16:46Z",
-  "title": "🟢 ⏳ 📚 cl-1.services.catalog@dinis (gen 1): two entries drafted, waiting on Dinis"
+  "updated": "2026-12-09T16:47Z",
+  "title": "🟢 ⏳ 📚 cl-1.services.catalog@dinis (gen 1)"
 }

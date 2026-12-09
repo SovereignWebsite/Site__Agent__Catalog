@@ -2,7 +2,12 @@
 
 Newest first. Times UTC from date -u (corrected at 16:34Z: earlier stamps had run ahead of the clock).
 
-Cost: 3.27 USD (get_session usage.cost_usd at 16:43Z); context 175k of 1M; paid tools: none; pushes today: 10
+Cost: 3.27 USD (get_session usage.cost_usd at 16:43Z); context 175k of 1M; paid tools: none; pushes today: 11
+
+## 2026-12-09 16:47Z (gen 1)
+- JML re-check: pass (Site__Agent__JML c8cdb3a). Its note applied: setup.json and agent.json basis now say plainly that in event 841c2463 Dinis typed "Yes start the designer" and the catalogue instruction is b.maestro's pasted text, taken as his by cl-1.decisions.
+- My parent is now cl-1.services.conductor@dinis gen 2 (session_018yvwtLqq6f1XtrYWfjbiWL); gen 1 recycled ~16:45Z.
+- Start-prompt template items applied (conductor gen 1, 16:44Z; Site__Agent__Conductor 1197ea5): title with nothing after (gen 1); clone check done (both remotes and dev match setup.json); memory line; never start or archive sessions; one push per turn; 6.4a; licence questions to cl-1.maestro; the once-licensed steps.
 
 ## 2026-12-09 16:46Z (gen 1)
 - Pushed the first two entries to Site__Services__Catalog dev, 7d709bc (check.sh passed): site/entries/security-review/ (drafted; evidence checked at source 9 Dec: Factory page, F-0026, Cyber Essentials product and cell sites and repositories) and site/entries/vciso-pack/ (idea; contents marked proposed; Dinis's words from F-0031). Each has entry.json, entry.md, replicate.md and a rendered page. tools/build-entries.py renders the list and pages from entry.json.
