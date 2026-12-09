@@ -2,7 +2,11 @@
 
 Newest first. Times UTC from date -u (corrected at 16:34Z: earlier stamps had run ahead of the clock).
 
-Cost: 3.27 USD (get_session usage.cost_usd at 16:43Z); context 175k of 1M; paid tools: none; pushes today: 13
+Cost: 3.27 USD (get_session usage.cost_usd at 16:43Z); context 175k of 1M; paid tools: none; pushes today: 14
+
+## 2026-12-09 16:51Z (gen 1)
+- Semgrep: cl-1.maestro gen 2 says Dinis's Semgrep briefing went to cl-1.security.semgrep@dinis (session_018yvwtM77ch1gVzgod24u6X, started today), which will hand me anything for the catalogue. Sent it the entry shape.
+- cl-1.decisions: catalog-review-and-vciso-v1 is with Dinis (a review is his own act). Asking him in this session; I tell cl-1.decisions his words when he answers.
 
 ## 2026-12-09 16:50Z (gen 1)
 - F-0031 claimed for account A, me as maker (Site__Factory a9bc26e; known-agents a17e014). I have no push to Site__Factory: board changes go to conductor gen 2.
