@@ -2,7 +2,12 @@
 
 Newest first. Times UTC from date -u (corrected at 16:34Z: earlier stamps had run ahead of the clock).
 
-Cost: 3.27 USD (get_session usage.cost_usd at 16:43Z); context 175k of 1M; paid tools: none; pushes today: 11
+Cost: 3.27 USD (get_session usage.cost_usd at 16:43Z); context 175k of 1M; paid tools: none; pushes today: 12
+
+## 2026-12-09 16:48Z (gen 1)
+- Conductor gen 2 (session_018yvwtLqq6f1XtrYWfjbiWL; key Site__Agent__Conductor 9479955) took over as my parent at 16:49Z. F-0031: account B handed it back unclaimed (Site__Factory 686389d); gen 2 will claim it with me as maker after cl-1.maestro confirms. I leave status.json alone.
+- Memo: 686389d says, second hand from b.maestro gen 14, that Dinis's memo is in blackhat-eu.day2 gen 1's session and vault lw6wfak9. Unconfirmed until read at source; I hold no key to that vault and do not seek one. Semgrep: conductor gen 1 holds none; Dinis is the source.
+- Fixed role.md: the recycle line was in the licence paragraph.
 
 ## 2026-12-09 16:47Z (gen 1)
 - JML re-check: pass (Site__Agent__JML c8cdb3a). Its note applied: setup.json and agent.json basis now say plainly that in event 841c2463 Dinis typed "Yes start the designer" and the catalogue instruction is b.maestro's pasted text, taken as his by cl-1.decisions.

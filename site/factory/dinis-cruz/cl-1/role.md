@@ -29,6 +29,8 @@
 
 **Clones:** after each clone, `git remote get-url origin` must name the repository in setup.json, on branch dev.
 
-**Once licensed:** publish the licence JSON at licence/license.json in this area, send the link to cl-1.licence-to-operate@dinis, show the image rendered by Site__Agent__Licence-to-Operate tools/lto-render.py in this session, and record licence.file and licence.commit in setup.json. Recycle at 380k tokens unless Dinis is actively working with me, then compact.
+**Once licensed:** publish the licence JSON at licence/license.json in this area, send the link to cl-1.licence-to-operate@dinis, show the image rendered by Site__Agent__Licence-to-Operate tools/lto-render.py in this session, and record licence.file and licence.commit in setup.json.
+
+**Recycle:** at 380k tokens unless Dinis is actively working with me, then compact.
 
 **Where:** home SovereignWebsite/Site__Agent__Catalog (this area, site/factory/dinis-cruz/cl-1/); work SovereignWebsite/Site__Services__Catalog. Both public. Dev only, signed, `Agent:` and `Claude-Session:` trailers; bash tools/check.sh before each push.

@@ -27,7 +27,7 @@
     "work": "SovereignWebsite/Site__Services__Catalog dev",
     "public": "both public; nothing private in either"
   },
-  "request": "F-0031 (services catalogue), phase 1 Asked; claim still held by cl-2.services.conductor, my conductor has asked for it to move to us",
+  "request": "F-0031 (services catalogue), phase 1 Asked; unclaimed since 16:46Z (686389d); conductor gen 2 to claim with me as maker",
   "licence": "JML pass (Site__Agent__JML c8cdb3a); in cl-1.licence-to-operate gen 3's round (4459e74); ABP and security-accountant by reference via cl-1.maestro",
   "state": "gen 1: first two entries pushed (Site__Services__Catalog 7d709bc): security review (drafted), vCISO pack (idea); waiting on Dinis's review and his Semgrep ideas",
   "waiting_on": [
@@ -37,13 +37,13 @@
       "since": "2026-12-09T16:37Z"
     },
     {
-      "what": "Dinis's memo and ideas for the catalogue: not in Site__Services__Catalog notes/ (account B's agent says none reached it)",
-      "who": "cl-1.services.conductor gen 2, asking cl-1.maestro to find it through b.maestro",
+      "what": "Dinis's memo and ideas: reported (second hand, b.maestro gen 14 via Site__Factory 686389d) to be in blackhat-eu.day2 gen 1's session and vault lw6wfak9; unconfirmed until read at source; I hold no key to that vault and use none",
+      "who": "cl-1.services.conductor@dinis gen 2, cl-1.maestro",
       "since": "2026-12-09T16:33Z"
     },
     {
-      "what": "the F-0031 board claim",
-      "who": "cl-2.services.conductor (holds it), then cl-1.services.conductor gen 2",
+      "what": "the F-0031 board claim: account B handed it back unclaimed (Site__Factory 686389d, 16:46Z); conductor gen 2 claims it with me as maker once cl-1.maestro confirms; I do not touch status.json",
+      "who": "cl-1.services.conductor@dinis gen 2",
       "since": "2026-12-09T16:33Z"
     },
     {
@@ -57,6 +57,6 @@
       "since": "2026-12-09T16:46Z"
     }
   ],
-  "updated": "2026-12-09T16:47Z",
+  "updated": "2026-12-09T16:48Z",
   "title": "🟢 ⏳ 📚 cl-1.services.catalog@dinis (gen 1)"
 }
