@@ -2,7 +2,12 @@
 
 Newest first. Times UTC from date -u (corrected at 16:34Z: earlier stamps had run ahead of the clock).
 
-Cost: 0 USD; context small (get_session 16:32 UTC: used_tokens reported 0 at start); paid tools: none; pushes today: 4
+Cost: 0 USD; context small (get_session 16:32 UTC: used_tokens reported 0 at start); paid tools: none; pushes today: 6
+
+## 2026-12-09 16:36Z (gen 1)
+- Conductor (16:32Z, 16:35Z): F-0031's claim is still cl-2.services.conductor's (108d57b was its filing); it has asked for the move. Licence and memo: it is asking cl-1.maestro. Go-ahead for the shape and an empty index only.
+- cl-1.decisions (16:35Z): catalog-first-entries filed (Site__Agent__Decisions fbc6717), goes to Dinis, recommends a). No decision of its records the memo.
+- Pushed to Site__Services__Catalog dev, 4dc84ba: site/entries/README.md (the shape), entry.schema.json, index.json (empty), index.html (empty entries page, linked to the Factory's Deliveries page), a link from the home page and llms.txt. check.sh passed. No entries.
 
 ## 2026-12-09 16:34Z (gen 1)
 - Key committed alone in Site__Services__Catalog: c48165d (same key; push access attached with add_repo).
