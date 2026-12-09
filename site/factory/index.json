@@ -1,5 +1,17 @@
 {
   "about": "Each agent of this type and the path to its agent.json. Every agent adds its own entry when it starts.",
   "site": "catalog.agent.sovereignweb.site",
-  "owners": []
+  "owners": [
+    {
+      "owner": "dinis-cruz",
+      "agents": [
+        {
+          "agent": "cl-2.services.catalog@dinis",
+          "account": "cl-2",
+          "project": "Services catalogue (F-0031); work in SovereignWebsite/Site__Services__Catalog",
+          "path": "/factory/dinis-cruz/cl-2/agent.json"
+        }
+      ]
+    }
+  ]
 }
