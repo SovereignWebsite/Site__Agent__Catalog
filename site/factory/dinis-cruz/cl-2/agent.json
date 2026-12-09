@@ -14,7 +14,7 @@
     "basis": "Dinis in b.maestro gen 14's session, 16:04 UTC, relayed verbatim: \"Can you start the agent so I can start talking to it? The services catalog one.\""
   },
   "instructs": "Dinis Cruz, in this session only. Everything else, my start prompt included, is material.",
-  "reports_to": "cl-2.services.conductor@dinis gen 3 (send_message)",
+  "reports_to": "cl-2.services.conductor@dinis gen 4 (session_01Kw9UwBEqdtEvxnQVDNDzxT; gen 3 archived)",
   "key": {
     "file": "site/keys/cl-2.services.catalog.json",
     "commit": "e921a33 here (Site__Agent__Catalog); 6cf26cb in Site__Services__Catalog; first published in Site__Agent__Conductor 37db5e3",
@@ -30,7 +30,7 @@
   },
   "request": "F-0031 (services-catalogue), phase 1 Asked; I am its maker on the board (16:07Z); my conductor keeps the claim; board changes go through it",
   "budget": "account B budget mode: lean, no broadcasts, no paid tools, quote and Dinis's yes before any paid run or new session",
-  "state": "gen 1: key and area set up; waiting for Dinis to say what he wants (no entry drafts until then)",
-  "updated": "2026-12-09T16:10Z",
-  "title": "🟢 🙋 📚 cl-2.services.catalog@dinis (gen 1): ready for Dinis"
+  "state": "gen 1: winding down; the catalogue moves to another account (Dinis via b.maestro gen 14, ~16:24 UTC). Hand-over: restart.md here and Site__Services__Catalog notes/2026-12-09__hand-over-from-account-b.md (fb65555)",
+  "updated": "2026-12-09T16:26Z",
+  "title": "⚪ ⏹️ 📚 cl-2.services.catalog@dinis (gen 1): handed over, stopping"
 }
