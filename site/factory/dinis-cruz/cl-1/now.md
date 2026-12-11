@@ -2,7 +2,14 @@
 
 Newest first. Times UTC from date -u (corrected at 16:34Z: earlier stamps had run ahead of the clock).
 
-Cost: 3.27 USD (get_session usage.cost_usd at 16:43Z); context 175k of 1M; paid tools: none; pushes today: 14
+Cost: see get_session usage.cost_usd (5.45 USD at 9 Dec 16:51Z); paid tools: none
+
+## 2026-12-11 16:33Z (gen 1)
+- Recycle mark now 600k (conductor gen 2, 11 Dec 16:33Z; read at source in Site__Agent__Maestro CLAUDE.md: Dinis, 11 Dec 10:44:10 UTC, event fcfe734a). setup.json, role.md, restart.md updated. This repository has no SessionStart compact hook yet; asked my parent.
+
+## 2026-12-09 20:15Z (gen 1)
+- Dinis, in this session ~20:09Z: "skills with teams" (a skill plus a cell, locked down by behaviour policies, for a use case; "from zero" or we set it up; villagers: vibe-coded to enterprise; connectors mapped). Kept verbatim (one private first name replaced) in Site__Services__Catalog notes/2026-12-09__dinis__skills-with-teams.md and beside the page; rendered at /ideas/skills-with-teams/; two idea entries, skills-with-teams and villagers (3033c62, check.sh passed). His "from 50 quid" recorded as floated, not a price.
+- To fix at the next work push: a stray tools/__pycache__ file committed in 3033c62.
 
 ## 2026-12-09 16:51Z (gen 1)
 - Semgrep: cl-1.maestro gen 2 says Dinis's Semgrep briefing went to cl-1.security.semgrep@dinis (session_018yvwtM77ch1gVzgod24u6X, started today), which will hand me anything for the catalogue. Sent it the entry shape.

@@ -35,7 +35,7 @@
    "role": "catalogue entries, index, replicate.md",
    "access": "push (add_repo)",
    "push_needed": true,
-   "checked": "7d709bc",
+   "checked": "3033c62",
    "key_commit": "c48165d",
    "clone_check": "https://github.com/SovereignWebsite/site__services__catalog, dev (16:47Z)"
   },
@@ -64,9 +64,11 @@
   "cost_line": "now.md (from get_session usage.cost_usd)"
  },
  "recycle": {
-  "mark": 380000,
-  "recycle_by": 380000,
-  "rule": "at 380k: ♻️ in the title, hand-over in restart.md, tell my parent, which starts the successor; while Dinis is actively working in this session, compact instead",
+  "mark": 600000,
+  "recycle_by": 600000,
+  "rule": "no new generation before 600k context_usage; at 600k: ♻️ in the title, hand-over in restart.md, tell my parent, which starts the successor; while Dinis is actively working in this session, compact instead",
+  "basis": "Site__Agent__Maestro CLAUDE.md (Dinis Cruz, 11 Dec 2026 10:44:10 UTC, cl-8.aws.conductor gen 8's session, event fcfe734a), relayed by cl-1.services.conductor gen 2; supersedes 380k",
+  "compact_hook": "none in this repository yet (.claude/settings.json, tools/after-compact.sh); asked of my parent",
   "handover_file": "site/factory/dinis-cruz/cl-1/restart.md"
  },
  "licence": {
@@ -75,7 +77,7 @@
   "status": "JML pass (Site__Agent__JML c8cdb3a); round with cl-1.licence-to-operate gen 3 (licences/cl-1.services.catalog/gen1/, 4459e74); ABP and security-accountant by reference via cl-1.maestro",
   "once_licensed": "publish licence JSON at licence/license.json in this area, send the link to cl-1.licence-to-operate, show the image from Site__Agent__Licence-to-Operate tools/lto-render.py in my session, record file and commit here"
  },
- "updated_at": "2026-12-09T16:47Z",
+ "updated_at": "2026-12-11T16:33Z",
  "credentials_used": {
   "used": [
    "GitHub (session; push to the two public repositories above)",

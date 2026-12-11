@@ -29,7 +29,7 @@
   },
   "request": "F-0031 (services catalogue): claimed for account A, conductor cl-1.services.conductor, maker me (Site__Factory a9bc26e)",
   "licence": "JML pass (Site__Agent__JML c8cdb3a); in cl-1.licence-to-operate gen 3's round (4459e74); ABP and security-accountant by reference via cl-1.maestro",
-  "state": "gen 1: first two entries pushed (Site__Services__Catalog 7d709bc): security review (drafted), vCISO pack (idea); waiting on Dinis's review and his Semgrep ideas",
+  "state": "gen 1: four entries in Site__Services__Catalog (3033c62): security review (drafted), vCISO pack, skills with teams, villagers (ideas); Dinis's skills-with-teams idea rendered at /ideas/skills-with-teams/; waiting on Dinis's answers",
   "waiting_on": [
     {
       "what": "licence round (JML, ABP and security-accountant by reference)",
@@ -42,7 +42,7 @@
       "since": "2026-12-09T16:33Z"
     },
     {
-      "what": "Dinis's review of the two entries and vCISO pack v1 contents (decision request 2026-12-09__catalog-review-and-vciso-v1)",
+      "what": "Dinis's review of the two entries and vCISO pack v1 contents (decision request 2026-12-09__catalog-review-and-vciso-v1); also on skills with teams: which skill first, first two use cases, public names",
       "who": "Dinis, in this session (cl-1.decisions filed it as with-Dinis: a review is his own act)",
       "since": "2026-12-09T16:46Z"
     },
@@ -52,6 +52,6 @@
       "since": "2026-12-09T16:51Z"
     }
   ],
-  "updated": "2026-12-09T16:51Z",
+  "updated": "2026-12-11T16:33Z",
   "title": "🟢 ⏳ 📚 cl-1.services.catalog@dinis (gen 1)"
 }

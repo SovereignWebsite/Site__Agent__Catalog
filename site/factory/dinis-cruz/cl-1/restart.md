@@ -1,6 +1,6 @@
 # cl-1.services.catalog@dinis: restart
 
-**Recycle point:** 380k tokens of context, unless Dinis is actively working in the session (then compact instead). Before recycling, bring now.md and agent.json up to date and tell my parent, cl-1.services.conductor@dinis gen 2 (https://claude.ai/code/session_018yvwtLqq6f1XtrYWfjbiWL).
+**Recycle point:** 600k tokens of context (Site__Agent__Maestro CLAUDE.md, Dinis 11 Dec 2026), unless Dinis is actively working in the session (then compact instead). Before recycling, bring now.md and agent.json up to date and tell my parent, cl-1.services.conductor@dinis gen 2 (https://claude.ai/code/session_018yvwtLqq6f1XtrYWfjbiWL).
 
 How gen 2 takes over:
 
