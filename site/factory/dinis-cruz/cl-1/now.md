@@ -4,6 +4,15 @@ Newest first. Times UTC from date -u (corrected at 16:34Z: earlier stamps had ru
 
 Cost: see get_session usage.cost_usd (5.45 USD at 9 Dec 16:51Z); paid tools: none
 
+## 2026-12-12 04:03Z (gen 1)
+- Parent now cl-1.services.conductor@dinis gen 3 (session_018yvwtMVndVa5ndMCZCKThH; key swap Site__Agent__Conductor cd747a4, checked). Compaction hook in this repository: 8d25955 (cl-1.infra gen 2).
+
+## 2026-12-11 22:05Z (gen 1)
+- Dinis (~21:12Z, this session): both entries look good; vCISO pack first, v1 as proposed; a skill for every agent; first use cases create a report and create a video; skills with teams and villagers public. Verbatim in Site__Services__Catalog notes/2026-12-11__dinis__vciso-first-and-skills.md; sent to cl-1.decisions to close catalog-review-and-vciso-v1.
+- Built vCISO pack v1 (afa2877): 11 policy templates and 5 recurring-work templates in site/entries/vciso-pack/pack/, each policy mapped to Cyber Essentials v3.3 aliases read from the Cyber Essentials product's data. Security review now "ready to show"; vCISO pack "drafted".
+- My mistake in afa2877: overwrote .gitignore, so _site/ was committed. Fixed in 79527f6 (also the stray __pycache__).
+- Dinis (~22:00Z): the memo vault lw6wfak9 should be public; he published its read key. I have not found where (code search hits only VoiceDebrief/VoiceDebrief__App__iOS, outside my scope, not opened). Asked him.
+
 ## 2026-12-11 16:33Z (gen 1)
 - Recycle mark now 600k (conductor gen 2, 11 Dec 16:33Z; read at source in Site__Agent__Maestro CLAUDE.md: Dinis, 11 Dec 10:44:10 UTC, event fcfe734a). setup.json, role.md, restart.md updated. This repository has no SessionStart compact hook yet; asked my parent.
 
