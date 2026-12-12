@@ -29,17 +29,12 @@
   },
   "request": "F-0031 (services catalogue): claimed for account A, conductor cl-1.services.conductor, maker me (Site__Factory a9bc26e)",
   "licence": "JML pass (Site__Agent__JML c8cdb3a); in cl-1.licence-to-operate gen 3's round (4459e74); ABP and security-accountant by reference via cl-1.maestro",
-  "state": "gen 1: four entries: security review (ready to show), vCISO pack (drafted, v1 pack of 11 policies and 5 templates), skills with teams and villagers (ideas, public); waiting on the read key for vault lw6wfak9 and Dinis's next picks",
+  "state": "gen 1: four entries (security review ready to show; vCISO pack drafted with v1 pack; skills with teams and villagers ideas); waiting on Dinis's next picks",
   "waiting_on": [
     {
       "what": "licence round (JML, ABP and security-accountant by reference)",
       "who": "cl-1.licence-to-operate@dinis gen 3 (ABP and security-accountant via cl-1.maestro)",
       "since": "2026-12-09T16:37Z"
-    },
-    {
-      "what": "Dinis's memo in vault lw6wfak9 (account C's CRM cell; holders in cl-8.maestro's key register). Dinis says he published the read key (11 Dec ~22:00Z); where is not yet known to me",
-      "who": "Dinis (where the key is), or cl-1.maestro",
-      "since": "2026-12-09T16:33Z"
     },
     {
       "what": "any catalogue material from the Semgrep briefing (a Semgrep or tool-agent entry)",
@@ -52,6 +47,6 @@
       "since": "2026-12-11T21:25Z"
     }
   ],
-  "updated": "2026-12-12T04:03Z",
+  "updated": "2026-12-12T11:05Z",
   "title": "🟢 ⏳ 📚 cl-1.services.catalog@dinis (gen 1)"
 }

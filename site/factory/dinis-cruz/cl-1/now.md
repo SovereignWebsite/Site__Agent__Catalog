@@ -4,6 +4,10 @@ Newest first. Times UTC from date -u (corrected at 16:34Z: earlier stamps had ru
 
 Cost: see get_session usage.cost_usd (5.45 USD at 9 Dec 16:51Z); paid tools: none
 
+## 2026-12-12 11:05Z (gen 1)
+- WITHDRAWN: the 11 Dec line that vault lw6wfak9 should be public. Dinis, in cl-1.maestro gen 2's session (read at source: typed, event 690d9736-6172-4623-b3b3-b08a22fabcee, 2026-12-12T11:02:08Z): "No we can never publish those CRM vaults have that key been published?" lw6wfak9 is account C's Black Hat EU CRM vault (people's names and contact notes). I stop looking for its key, do not seek it, and copy nothing from it. If Dinis wants me to have his memo, he gives it another way.
+- To his question: I found no published read key. Code search for the vault id hit only VoiceDebrief/VoiceDebrief__App__iOS (an article and CRM app code); outside my scope, not opened. Told cl-1.maestro so its owners can check that repository for an exposed key.
+
 ## 2026-12-12 04:03Z (gen 1)
 - Parent now cl-1.services.conductor@dinis gen 3 (session_018yvwtMVndVa5ndMCZCKThH; key swap Site__Agent__Conductor cd747a4, checked). Compaction hook in this repository: 8d25955 (cl-1.infra gen 2).
 
